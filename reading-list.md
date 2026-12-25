@@ -1,16 +1,41 @@
 ## Deep Learning
 
 - [Backpropagation: Learning Representations by Back-Propagating Errors](https://doi.org/10.1038/323533a0)
+- [MDL Weights: Keeping Neural Networks Simple by Minimizing the Description Length of the Weights](https://dl.acm.org/doi/10.1145/168304.168306)
 - [LeNet: Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
+- [MDL Tutorial: A Tutorial Introduction to the Minimum Description Length Principle](https://arxiv.org/abs/math/0406077)
+- [MSI: Machine Super Intelligence](https://www.vetta.org/documents/Machine_Super_Intelligence.pdf)
 - [AlexNet: ImageNet Classification with Deep Convolutional Neural Networks](https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html)
+- [RNN Regularization: Recurrent Neural Network Regularization](https://arxiv.org/abs/1409.2329)
+- [NTM: Neural Turing Machines](https://arxiv.org/abs/1410.5401)
+- [Adam: A Method for Stochastic Optimization](https://arxiv.org/abs/1412.6980)
 - [BatchNorm: Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift](https://arxiv.org/abs/1502.03167)
 - [Dropout: A Simple Way to Prevent Neural Networks from Overfitting](https://jmlr.org/papers/v15/srivastava14a.html)
-- [Adam: A Method for Stochastic Optimization](https://arxiv.org/abs/1412.6980)
+- [Knowledge Distillation: Distilling the Knowledge in a Neural Network](https://arxiv.org/abs/1503.02531)
+- [VLA: Variational Lossy Autoencoder](https://arxiv.org/abs/1611.02731)
+- [MPNN: Neural Message Passing for Quantum Chemistry](https://arxiv.org/abs/1704.01212)
+- [Relational Reasoning: A Simple Neural Network Module for Relational Reasoning](https://arxiv.org/abs/1706.01427)
+- [Lottery Ticket: The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks](https://arxiv.org/abs/1803.03635)
+- [RMC: Relational Recurrent Neural Networks](https://arxiv.org/abs/1806.01822)
+- [Double Descent: Deep Double Descent: Where Bigger Models and More Data Hurt](https://arxiv.org/abs/1912.02292)
+- [Grokking: Generalization Beyond Overfitting on Small Algorithmic Datasets](https://arxiv.org/abs/2201.02177)
 
 ## Computer Vision
 
+- [VGGNet: Very Deep Convolutional Networks for Large-Scale Image Recognition](https://arxiv.org/abs/1409.1556)
+- [Inception: Going Deeper with Convolutions](https://arxiv.org/abs/1409.4842)
+- [Dilated Convolutions: Multi-Scale Context Aggregation by Dilated Convolutions](https://arxiv.org/abs/1511.07122)
 - [ResNet: Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385)
+- [ResNet-v2: Identity Mappings in Deep Residual Networks](https://arxiv.org/abs/1603.05027)
+- [Focal Loss: Focal Loss for Dense Object Detection](https://arxiv.org/abs/1708.02002)
+- [StyleGAN: A Style-Based Generator Architecture for Generative Adversarial Networks](https://arxiv.org/abs/1812.04948)
+- [MoCo: Momentum Contrast for Unsupervised Visual Representation Learning](https://arxiv.org/abs/1911.05722)
+- [SimCLR: A Simple Framework for Contrastive Learning of Visual Representations](https://arxiv.org/abs/2002.05709)
+- [BYOL: Bootstrap Your Own Latent: A New Approach to Self-Supervised Learning](https://arxiv.org/abs/2006.07733)
 - [ViT: An Image Is Worth 16x16 Words: Transformers for Image Recognition at Scale](https://arxiv.org/abs/2010.11929)
+- [DINO: Emerging Properties in Self-Supervised Vision Transformers](https://arxiv.org/abs/2104.14294)
+- [MAE: Masked Autoencoders Are Scalable Vision Learners](https://arxiv.org/abs/2111.06377)
+- [ConvNeXt: A ConvNet for the 2020s](https://arxiv.org/abs/2201.03545)
 
 ## NLP
 
@@ -18,19 +43,38 @@
 - [GloVe: Global Vectors for Word Representation](https://aclanthology.org/D14-1162/)
 - [Seq2Seq: Sequence to Sequence Learning with Neural Networks](https://arxiv.org/abs/1409.3215)
 - [Bahdanau Attention: Neural Machine Translation by Jointly Learning to Align and Translate](https://arxiv.org/abs/1409.0473)
+- [Pointer Networks: Pointer Networks](https://arxiv.org/abs/1506.03134)
+- [Order Matters: Sequence to Sequence for Sets](https://arxiv.org/abs/1511.06391)
 - [Transformer: Attention Is All You Need](https://arxiv.org/abs/1706.03762)
-- [ELMo: Deep Contextualized Word Representations](https://arxiv.org/abs/1802.05365)
 - [ULMFiT: Universal Language Model Fine-tuning for Text Classification](https://arxiv.org/abs/1801.06146)
+- [ELMo: Deep Contextualized Word Representations](https://arxiv.org/abs/1802.05365)
 - [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805)
 - [RoBERTa: A Robustly Optimized BERT Pretraining Approach](https://arxiv.org/abs/1907.11692)
-- [T5: Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer](https://arxiv.org/abs/1910.10683)
+- [Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks](https://arxiv.org/abs/1908.10084)
+- [ALBERT: A Lite BERT for Self-supervised Learning of Language Representations](https://arxiv.org/abs/1909.11942)
 - [DistilBERT: A Distilled Version of BERT](https://arxiv.org/abs/1910.01108)
+- [T5: Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer](https://arxiv.org/abs/1910.10683)
+- [monoBERT: Multi-Stage Document Ranking with BERT](https://arxiv.org/abs/1910.14424)
 - [XLM-R: Unsupervised Cross-lingual Representation Learning at Scale](https://arxiv.org/abs/1911.02116)
+- [ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators](https://arxiv.org/abs/2003.10555)
 - [DeBERTa: Decoding-enhanced BERT with Disentangled Attention](https://arxiv.org/abs/2006.03654)
 - [Awesome-Align: Word Alignment by Fine-tuning Embeddings on Parallel Corpora](https://arxiv.org/abs/2101.08231)
+- [MLM Masking: Should You Mask 15% in Masked Language Modeling?](https://arxiv.org/abs/2202.08005)
 - [GLiNER: Generalist Model for Named Entity Recognition Using Bidirectional Transformer](https://arxiv.org/abs/2311.08526)
+- [MosaicBERT: A Bidirectional Encoder Optimized for Fast Pretraining](https://arxiv.org/abs/2312.17482)
+- [Nomic Embed: Training a Reproducible Long Context Text Embedder](https://arxiv.org/abs/2402.01613)
 - [ModernBERT: Smarter, Better, Faster, Longer: A Modern Bidirectional Encoder for Fast, Memory Efficient, and Long Context Finetuning and Inference](https://arxiv.org/abs/2412.13663)
 - [GLiNER2: An Efficient Multi-Task Information Extraction System with Schema-Driven Interface](https://arxiv.org/abs/2507.18546)
+- [ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT](https://arxiv.org/abs/2004.12832)
+- [ColBERTv2: Effective and Efficient Retrieval via Lightweight Late Interaction](https://arxiv.org/abs/2112.01488)
+- [ColPali: Efficient Document Retrieval with Vision Language Models](https://arxiv.org/abs/2407.01449)
+- [E5: Text Embeddings by Weakly-Supervised Contrastive Pre-training](https://arxiv.org/abs/2212.03533)
+- [Col-Bandit: Query-Time Top-K Estimation for Late-Interaction Retrieval](https://arxiv.org/abs/2602.02827)
+- [MUVERA: Multi-Vector Retrieval via Fixed Dimensional Encodings](https://arxiv.org/abs/2405.19504)
+- [Superintelligent Retrieval Agent: The Next Frontier of Agentic Retrieval](https://arxiv.org/abs/2605.06647)
+- [NeoBERT: A Next-Generation BERT](https://arxiv.org/abs/2502.19587)
+- [Ettin: Seq vs Seq: An Open Suite of Paired Encoders and Decoders](https://arxiv.org/abs/2507.11412)
+- [UltraBERT: Beyond the Limit of BERT Pre-Training](https://arxiv.org/abs/2610.15028)
 
 ## Large Language Models
 
@@ -43,6 +87,7 @@
 - [Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity](https://arxiv.org/abs/2101.03961)
 - [WebGPT: Browser-Assisted Question-Answering with Human Feedback](https://arxiv.org/abs/2112.09332)
 - [Chinchilla: Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556)
+- [PaLM: Scaling Language Modeling with Pathways](https://arxiv.org/abs/2204.02311)
 - [PAL: Program-Aided Language Models](https://arxiv.org/abs/2211.10435)
 - [CoT: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903)
 - [Self-Consistency: Self-Consistency Improves Chain of Thought Reasoning in Language Models](https://arxiv.org/abs/2203.11171)
@@ -54,15 +99,40 @@
 - [Plan-and-Solve: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models](https://arxiv.org/abs/2305.04091)
 - [Tree of Thoughts (ToT): Deliberate Problem Solving with Large Language Models](https://arxiv.org/abs/2305.10601)
 - [Mistral 7B](https://arxiv.org/abs/2310.06825)
-- [SSMs: Mamba: Linear-Time Sequence Modeling with Selective State Spaces](https://arxiv.org/abs/2312.00752)
 - [Mixtral: Mixtral of Experts](https://arxiv.org/abs/2401.04088)
+- [MCTSr: Accessing GPT-4 Level Mathematical Olympiad Solutions via Monte Carlo Tree Self-Refine](https://arxiv.org/abs/2406.07394)
 - [Test-Time Compute Scaling: Scaling LLM Test-Time Compute Optimally Can Be More Effective than Scaling Model Parameters](https://arxiv.org/abs/2408.03314)
+
+## Architecture
+
+- [RPE: Self-Attention with Relative Position Representations](https://arxiv.org/abs/1803.02155)
+- [GPipe: Easy Scaling with Micro-Batch Pipeline Parallelism](https://arxiv.org/abs/1811.06965)
+- [RMSNorm: Root Mean Square Layer Normalization](https://arxiv.org/abs/1910.07467)
+- [SwiGLU: GLU Variants Improve Transformer](https://arxiv.org/abs/2002.05202)
+- [GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding](https://arxiv.org/abs/2006.16668)
+- [RoPE: RoFormer: Enhanced Transformer with Rotary Position Embedding](https://arxiv.org/abs/2104.09864)
+- [ALiBi: Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation](https://arxiv.org/abs/2108.12409)
+- [GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints](https://arxiv.org/abs/2305.13245)
+- [MLA (DeepSeek-V2): A Strong, Economical, and Efficient Mixture-of-Experts Language Model](https://arxiv.org/abs/2405.04434)
+
+## Inference Optimization
+
+- [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](https://arxiv.org/abs/2205.14135)
+- [Speculative Decoding: Fast Inference from Transformers via Speculative Decoding](https://arxiv.org/abs/2211.17192)
+- [FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning](https://arxiv.org/abs/2307.08691)
+- [YaRN: Efficient Context Window Extension of Large Language Models](https://arxiv.org/abs/2309.00071)
+- [vLLM: Efficient Memory Management for Large Language Model Serving with PagedAttention](https://arxiv.org/abs/2309.06180)
+- [Splitwise: Efficient Generative LLM Inference Using Phase Splitting](https://arxiv.org/abs/2311.18677)
+- [FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision](https://arxiv.org/abs/2407.08608)
 
 ## Multimodal & Vision-Language Models
 
+- [Deep Speech 2: End-to-End Speech Recognition in English and Mandarin](https://arxiv.org/abs/1512.02595)
 - [Whisper: Robust Speech Recognition via Large-Scale Weak Supervision](https://arxiv.org/abs/2212.04356)
 - [CLIP: Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/abs/2103.00020)
 - [DALL-E: Zero-Shot Text-to-Image Generation](https://arxiv.org/abs/2102.12092)
+- [SigLIP: Sigmoid Loss for Language Image Pre-Training](https://arxiv.org/abs/2303.15343)
+- [Reproducible scaling laws for contrastive language-image learning](https://arxiv.org/abs/2212.07143)
 
 ## Deep Reinforcement Learning
 
@@ -71,6 +141,7 @@
 - [DQN: Playing Atari with Deep Reinforcement Learning](https://arxiv.org/abs/1312.5602)
 - [TRPO: Trust Region Policy Optimization](https://arxiv.org/abs/1502.05477)
 - [GAE: High-Dimensional Continuous Control Using Generalized Advantage Estimation](https://arxiv.org/abs/1506.02438)
+- [A3C: Asynchronous Methods for Deep Reinforcement Learning](https://arxiv.org/abs/1602.01783)
 - [PPO: Proximal Policy Optimization Algorithms](https://arxiv.org/abs/1707.06347)
 - [AlphaGo: Mastering the Game of Go with Deep Neural Networks and Tree Search](https://doi.org/10.1038/nature16961)
 
@@ -86,10 +157,16 @@
 - [DPO: Direct Preference Optimization: Your Language Model Is Secretly a Reward Model](https://arxiv.org/abs/2305.18290)
 - [OPD: On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes](https://arxiv.org/abs/2306.13649)
 - [PRMs: Let's Verify Step by Step](https://arxiv.org/abs/2305.20050)
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314)
 - [DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models](https://arxiv.org/abs/2402.03300)
 - [DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning](https://arxiv.org/abs/2501.12948)
 - [Agentic RL: The Landscape of Agentic Reinforcement Learning for LLMs: A Survey](https://arxiv.org/abs/2509.02547)
 - [DR Tulu (RLER): Reinforcement Learning with Evolving Rubrics for Deep Research](https://arxiv.org/abs/2511.19399)
+
+## Technical AI Safety
+
+- [AI Safety via Debate](https://arxiv.org/abs/1805.00899)
+- [Scalable Agent Alignment via Reward Modeling: A Research Direction](https://arxiv.org/abs/1811.07871)
 
 ## Mechanistic Interpretability
 
@@ -110,8 +187,10 @@
 - [Circuit Tracing: Revealing Computational Graphs in Language Models](https://transformer-circuits.pub/2025/attribution-graphs/methods.html)
 - [Biology of an LLM: On the Biology of a Large Language Model](https://transformer-circuits.pub/2025/attribution-graphs/biology.html)
 
-## Diffusion Models
+## Diffusion & Generative Models
 
+- [VAE: Auto-Encoding Variational Bayes](https://arxiv.org/abs/1312.6114)
+- [GAN: Generative Adversarial Networks](https://arxiv.org/abs/1406.2661)
 - [DDPM: Denoising Diffusion Probabilistic Models](https://arxiv.org/abs/2006.11239)
 - [DDIM: Denoising Diffusion Implicit Models](https://arxiv.org/abs/2010.02502)
 - [Score-SDE: Score-Based Generative Modeling through Stochastic Differential Equations](https://arxiv.org/abs/2011.13456)
@@ -131,9 +210,34 @@
 
 - [TabPFN: A Transformer That Solves Small Tabular Classification Problems in a Second](https://arxiv.org/abs/2207.01848)
 - [TabPFN v2: Accurate Predictions on Small Data with a Tabular Foundation Model](https://www.nature.com/articles/s41586-024-08328-6)
+- [TabPFN-TS: From Tables to Time: Extending TabPFN-v2 to Time Series Forecasting](https://arxiv.org/abs/2501.02945)
 - [TabPFN-2.5: Advancing the State of the Art in Tabular Foundation Models](https://arxiv.org/abs/2511.08667)
 - [TabICL: A Tabular Foundation Model for In-Context Learning on Large Data](https://proceedings.mlr.press/v267/qu25d.html)
 - [TabICLv2: A Better, Faster, Scalable, and Open Tabular Foundation Model](https://openreview.net/forum?id=SxsyLjIfWB)
+- [On Finetuning Tabular Foundation Models](https://arxiv.org/abs/2506.08982)
 - [ConTextTab: A Semantics-Aware Tabular In-Context Learner](https://papers.nips.cc/paper_files/paper/2025/hash/d807e7678ba3afd3a904f4af52819e77-Abstract-Conference.html)
 - [TabDPT: Scaling Tabular Foundation Models on Real Data](https://proceedings.neurips.cc/paper_files/paper/2025/hash/fc0e3f908a2116ba529ad0a1530a3675-Abstract-Conference.html)
 - [TabArena: A Living Benchmark for Machine Learning on Tabular Data](https://papers.neurips.cc/paper_files/paper/2025/hash/1697e3fb412da11dc9488249f9e7bbc9-Abstract-Datasets_and_Benchmarks_Track.html)
+- [FlexTab: A Flexible Encoder-Decoder Architecture for In-Context Learning Across Diverse Tabular Tasks](https://arxiv.org/abs/2606.30336)
+
+## State Space Models
+
+- [Legendre Memory Units: Continuous-Time Representation in Recurrent Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2019/file/952285b9b7e7a1be5aa7849f32ffff05-Paper.pdf)
+- [HiPPO: Recurrent Memory with Optimal Polynomial Projections](https://arxiv.org/abs/2008.07669)
+- [LSSL: Combining Recurrent, Convolutional, and Continuous-time Models with Linear State-Space Layers](https://arxiv.org/abs/2110.13985)
+- [S4: Efficiently Modeling Long Sequences with Structured State Spaces](https://arxiv.org/abs/2111.00396)
+- [S4D: On the Parameterization and Initialization of Diagonal State Space Models](https://arxiv.org/abs/2206.11893)
+- [S5: Simplified State Space Layers for Sequence Modeling](https://arxiv.org/abs/2208.04933)
+- [H3: Hungry Hungry Hippos: Towards Language Modeling with State Space Models](https://arxiv.org/abs/2212.14052)
+- [Mamba: Linear-Time Sequence Modeling with Selective State Spaces](https://arxiv.org/abs/2312.00752)
+- [Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality](https://arxiv.org/abs/2405.21060)
+
+## Graph ML
+
+- [GAT: Graph Attention Networks](https://arxiv.org/abs/1710.10903)
+- [Graphormer: Do Transformers Really Perform Bad for Graph Representation?](https://arxiv.org/abs/2106.05234)
+
+## World Models
+
+- [Path Towards AMI: A Path Towards Autonomous Machine Intelligence](https://openreview.net/forum?id=BZ5a1r-kVsf)
+- [I-JEPA: Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture](https://arxiv.org/abs/2301.08243)
